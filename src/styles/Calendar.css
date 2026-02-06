@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+/* Calendar */
+.react-datepicker {
+  @apply border-none;
+}
+
+.react-datepicker__header {
+  @apply bg-white font-stretch-90% border-none capitalize font-bold;
+}
+
+/* icon next and previus */
+.react-datepicker__navigation-icon::before {
+  @apply border-orange-400 hover:border-amber-950;
+}
+
+.react-datepicker__navigation-icon:hover::before {
+  @apply border-orange-600;
+}
